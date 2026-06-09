@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- Name: Troy Hoff -->
+<!-- Course: ITSE-1311.005 -->
+<!-- Assignment: part_1.44.html -->
+<!-- Date: April 2, 2026 -->
+<!-- Topic: Text type to Range -->
+<!-- CDN --> responsive design and + in selection -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Range Control</title>
+    <style>
+        input { font-size : 4em;
+                background-color: lightgreen;}
+
+        input[type="range"]
+                { width : 50%;}
+    </style>
+    <script>
+        function updateRange(val) {
+                console.log("val = ",val);
+                val3 = val + 1
+                console.log("val3 = ", val3);
+                document.getElementById("output").value=val;
+
+        }
+        function updateText(val2) {
+                console.log("val = ",val2)
+                document.getElementById("range_1").value=val
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Input Range Control</h1>
+        <hr>
+    </header>
+    <br>
+    <input type="range"  
+            id="range_1"
+            name="a_range"
+            min="0"
+            max="1000"
+            step="37"
+            value="200"
+            onchange = "updateRange(this.value);">
+    <br>
+    <br>
+    <input  type="text" 
+            id="output" 
+            size="4" 
+            value=""
+            placeholder="output"
+            onchange = "updateText(this.value);">
+    <br>
+    <br>
+    <pre>
+        I am here on this day,
+        finishing up this assignment.
+    </pre>
+    
+</body>
+</html>

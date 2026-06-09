@@ -1,0 +1,11 @@
+file:///
+C:/Users/troyj/OneDrive/Collin%20College/Beginning%20Web%20Development/part_1/index_1.7.html
+?
+f_name=troy
+&
+l_name=hoff
+&
+age=23
+&
+password=nineplustenis21
+#
